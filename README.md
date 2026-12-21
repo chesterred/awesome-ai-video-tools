@@ -18,6 +18,7 @@ A curated list of tools, models, and services for AI video generation, editing, 
 - Pika — short-clip generator with style presets.
 - Luma Dream Machine — hosted text/image-to-video.
 - Kling — hosted generation with motion control.
+- **[Maestro by Ace Data Cloud](https://docs.acedata.cloud/en/guides/maestro/maestro_videos)** — hosted API for turning a brief and reference media into a narrated, captioned draft, with documented task lookup and revisions.
 
 ## Editing and post-production
 
